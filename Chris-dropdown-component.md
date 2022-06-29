@@ -11,6 +11,7 @@
 </datalist>
 
 ```
+<img width="970" alt="Screen Shot 2022-06-29 at 5 26 25 PM" src="https://user-images.githubusercontent.com/3789320/176430701-4e9f330e-8f19-4a46-9e3a-4c248f43aa2a.png">
 
 
 # dataform.js
@@ -34,6 +35,7 @@ $scope.initFormRicOption = function (formId, term = '') {
 }
 
 ```
+<img width="865" alt="Screen Shot 2022-06-29 at 5 27 01 PM" src="https://user-images.githubusercontent.com/3789320/176430793-e784ee6c-80bd-4fa2-b5c9-5f737671df7d.png">
 
 # dataService.js
 
@@ -54,4 +56,5 @@ this.ricLookup = function (term) {
 }
 
 ```
+<img width="984" alt="Screen Shot 2022-06-29 at 5 27 18 PM" src="https://user-images.githubusercontent.com/3789320/176430860-630f892e-7068-477e-911c-0705117c6cd6.png">
 

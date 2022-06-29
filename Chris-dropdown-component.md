@@ -51,6 +51,7 @@ $scope.initFormRicOption = function (formId, term = '') {
 this.ricLookup = function (term) {
 
 
+	// ATTENTION : UNCOMMENT THES 2 LINES FOR CALLING URL, COMMENT LINES ARE SECOND line starts with `returns`
 	// const url = `https://ibd-engineering.site.gs.com/global/api/ric_lookup`
 	// return $http.post(url, { term, nyseNasdaqOnly: false, primaryOnly: true, includeDelisted: false, includeETFs: false, includeAdrGdrBdr: false })
 

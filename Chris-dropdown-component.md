@@ -2,6 +2,14 @@
 # dataform.html
 
 ```
+
+<form ng-init="formId='form_'+index; ricOptions[formId] = [];initFormRicOption(formId)" id="{{formId}}"
+```
+<img width="871" alt="Screen Shot 2022-06-29 at 5 53 31 PM" src="https://user-images.githubusercontent.com/3789320/176435384-2b2d61c5-ef20-46c9-a1ea-99e2fdcf9cfa.png">
+
+
+
+```
 <div class="mb-2"><input form="dataform{{index}}" type="text" class="form-control" id="ric1"
 		name="ric" ng-model="formData[index].ric" ng-required="true" list="ricOptions{{formId}}"
 		size="4" ng-change="listenRicChange(formId, formData[index].ric)"></div>
